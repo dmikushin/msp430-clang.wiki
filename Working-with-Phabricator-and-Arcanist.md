@@ -36,3 +36,15 @@ arc install-certificate
 ```
 arc list
 ```
+
+* Load a patch being under revision in Phabricator:
+
+```
+arc patch D56925
+```
+
+* Commit an update to the patch branch and publish it as an update in Phabricator:
+
+```
+arc diff --update D56925
+```
