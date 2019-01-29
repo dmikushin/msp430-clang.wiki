@@ -31,6 +31,13 @@ cd /to/llvm/clone/path
 arc install-certificate
 ```
 
+and/or:
+
+```
+cd /to/clang/clone/path
+arc install-certificate
+```
+
 * Show my currently active patches under review:
 
 ```
